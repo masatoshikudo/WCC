@@ -7,10 +7,10 @@ import { MOBILE_STICKY_LAYOUT_BOTTOM_PAD_CLASS } from "@/lib/layout/mobile-dock"
 import { cn } from "@/lib/utils/cn";
 
 /**
- * B3 デザインのページ（トップ・ご相談）は、専用のヘッダー・フッター・スマホ下部ボタンを持つ。
+ * B3 デザインのページ（トップ・ご相談・LP）は、専用のヘッダー・フッター・スマホ下部ボタンを持つ。
  * サイト共通のヘッダー・フッター・下部ボタンはこれらのページでは出さない。
  */
-const B3_PATHS = ["/", "/book"];
+const B3_PATHS = ["/", "/book", "/lp"];
 const isHome = (pathname: string | null) =>
   !!pathname && B3_PATHS.some((p) => pathname === p || (p !== "/" && pathname.startsWith(`${p}/`)));
 
